@@ -1,0 +1,135 @@
+/* import google font -poppins */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* Card Container */
+.container{
+    position: relative;
+    width: 400px;
+    height: 240px;
+    border-radius: 18px;
+    padding: 25px;
+    color: #fff;
+    background: linear-gradient(135deg, #141414, #2c2c2c);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    overflow: hidden;
+}
+
+/* Shine Effect */
+.container::before{
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        120deg,
+        rgba(255,255,255,0.15) 0%,
+        rgba(255,255,255,0.05) 40%,
+        transparent 60%
+    );
+    transform: rotate(25deg);
+}
+
+/* Header */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+    position: relative;
+}
+
+/* Logo */
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img{
+    width: 45px;
+}
+
+.logo h5{
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+/* Chip */
+.chip{
+    width: 55px;
+}
+
+/* Card Details Section */
+.card-details{
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    right: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+/* Card Number & Name */
+.name-number h6{
+    font-size: 10px;
+    font-weight: 400;
+    opacity: 0.7;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.number{
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.name{
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+/* Expiry */
+.valid-date h6{
+    font-size: 10px;
+    opacity: 0.7;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.valid-date h5{
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Optional Hover Effect */
+.container:hover{
+    transform: scale(1.05);
+    transition: 0.4s ease;
+}
+
+
+
